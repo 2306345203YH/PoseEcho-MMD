@@ -36,7 +36,7 @@ def capture(clip):
     original = folder / ("original" + Path(file).suffix)
     if not original.exists():
         url = "https://upload.wikimedia.org/wikipedia/commons/" + file
-        req = Request(url, headers={"User-Agent": "ARDZMotionStudio/2.1 (https://github.com/2306345203YH/DZshibieMMD)"})
+        req = Request(url, headers={"User-Agent": "ARDZMotionStudio/2.1 (https://github.com/2306345203YH/PoseEcho-MMD)"})
         with urlopen(req, timeout=90) as response:
             data = response.read()
         if sha256(data).hexdigest() != digest:

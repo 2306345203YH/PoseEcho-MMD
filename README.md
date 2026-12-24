@@ -1,6 +1,6 @@
-# ARDZ Motion Studio 2.1
+# PoseEcho-MMD
 
-Windows 桌面动作捕获工具。导入单人图片、视频或摄像头画面，用目标模型预览姿态，导出 MMD 动作与 ARXJ 动作包。
+PoseEcho-MMD 是一款 Windows 桌面动作捕获工具。导入单人图片、视频或摄像头画面，用目标模型预览姿态，导出 MMD 动作与 ARXJ 动作包。当前 2.1 版的窗口和可执行文件沿用 ARDZ Motion Studio 名称。
 
 - 目标模型支持 PMX、PMD、带人形骨架的 GLB 与 VRM。实际回归使用 PMX 和 GLB，PMD 和 VRM 仅验证过小型预览网格。
 - 视频按原始时间戳生成 30 FPS VMD。单图生成 VPD 和单帧 VMD。预览直接使用导出的骨骼关键帧。
